@@ -1,0 +1,15 @@
+# The instance's settings OVERLAY (ADR 0011 decision 3): everything not set here is the
+# framework's default (bamr87/bamr87 _data/fleet.yml at `framework.ref`).
+hub:
+  repo: bash-365/.github
+  # Whose repositories ARE this fleet: "owned" means these, everywhere.
+  owners: [bash-365]
+  shared: bash-365/.github
+  default_branch: main
+# The framework this instance is built for (decision 4). `ref` is the tag its
+# workflows pin; `kit` is the instance kit its skeleton came from — both move
+# with `tools/dash upgrade` (`--ref` for a new major), never by hand.
+framework:
+  repo: bamr87/bamr87
+  ref: v2
+  kit: 0.1.0

@@ -1,0 +1,14 @@
+# Who this control plane is: what the console's shell, Home page and feeds show.
+name: BASH Consulting LLC
+handle: bash-365
+avatar: https://github.com/bash-365.png
+site:
+  title: bash-365
+  url: https://www.bash-365.com
+links:
+- label: GitHub
+  icon: github
+  url: https://github.com/bash-365
+- label: Website
+  icon: world
+  url: https://www.bash-365.com
