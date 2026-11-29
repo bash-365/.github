@@ -1,0 +1,6 @@
+# kit: instance v0.1.0 — seeded by bamr87/bamr87 templates/instance/; `tools/dash upgrade` keeps it.
+# What the fleet tools write beside an instance: local state, never committed.
+.fleet/
+.dash-lake/
+.dash-live/
+.env

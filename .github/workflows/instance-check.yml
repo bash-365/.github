@@ -1,0 +1,23 @@
+# kit: instance v0.1.0 — seeded by bamr87/bamr87 templates/instance/ and moved forward by
+# `tools/dash upgrade`. Edit the kit, not this copy: an edited copy is skipped by every later upgrade.
+#
+# Checks this instance against the framework it pins (ADR 0011): settings the
+# framework does not know, registry rows that are malformed or disagree with the
+# framework's own, an identity that names no owner, and a skeleton older than
+# the framework's instance kit. Weekly, on every pull request, and on demand.
+name: instance-check
+
+on:
+  schedule:
+    - cron: '23 12 * * 1'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: bamr87/bamr87/.github/workflows/instance-check.yml@v2
+    with:
+      hub-ref: v2

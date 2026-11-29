@@ -1,0 +1,99 @@
+# bash-365's fleet: the repositories this instance lists. Seeded by `tools/dash init` from bamr87/bamr87's registry; the instance's own from here on.
+- name: bash-365-apex
+  slug: bash-365-apex
+  branch: main
+  repo_url: https://github.com/bash-365/bash-365-apex
+  description: Client-side redirect from the bash-365.com apex domain to www, served by GitHub Pages for BASH Consulting.
+  stack:
+  - html
+  - github-pages
+  category: docs
+  status: maintenance
+  featured: false
+  maintained: true
+  live_url: https://bash-365.com
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: site
+    tier: tokens
+    framework: static-html
+    surfaces:
+    - browser
+    token_version: none
+    entry_url: https://bash-365.com
+    shell: none
+- name: bash-365.com
+  slug: bash-365.com
+  branch: main
+  repo_url: https://github.com/bash-365/bash-365.com
+  description: BASH Consulting's website at bash-365.com — a content site the content atlas already tracks, now checked out in the hub too.
+  stack:
+  - python
+  - jekyll
+  category: docs
+  status: active
+  featured: false
+  maintained: true
+  live_url: https://www.bash-365.com/
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: site
+    tier: tokens
+    framework: jekyll-zer0
+    surfaces:
+    - browser
+    token_version: none
+    entry_url: https://www.bash-365.com/
+    shell: zer0
+- name: bashos
+  slug: bashos
+  branch: main
+  repo_url: https://github.com/bash-365/bashos
+  description: Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine.
+  stack:
+  - python
+  - langgraph
+  - opencode
+  - ai
+  - cli
+  category: dev-tools
+  status: active
+  featured: false
+  maintained: true
+  live_url: null
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: none
+    tier: none
+    framework: python-tui
+    surfaces:
+    - terminal
+    token_version: none
+    entry_url: null
+    shell: none
+- name: csv-vscoode
+  slug: csv-vscoode
+  branch: main
+  repo_url: https://github.com/bash-365/csv-vscoode
+  description: CSV Grid Viewer — VS Code extension to view .csv files in a grid and sum selected cells.
+  stack:
+  - typescript
+  - vscode
+  category: dev-tools
+  status: archived
+  featured: false
+  maintained: false
+  live_url: null
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
