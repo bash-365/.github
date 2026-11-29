@@ -18,6 +18,6 @@ permissions:
 
 jobs:
   check:
-    uses: bamr87/bamr87/.github/workflows/instance-check.yml@feature/instance-kit
+    uses: bamr87/bamr87/.github/workflows/instance-check.yml@9b69e60a450187966de98b951c01320ebc563740
     with:
-      hub-ref: feature/instance-kit
+      hub-ref: 9b69e60a450187966de98b951c01320ebc563740
