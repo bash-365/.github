@@ -1,0 +1,10 @@
+name: probe
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  conformance:
+    uses: bamr87/bamr87/.github/workflows/fleet-conformance.yml@v2
+    with:
+      hub-ref: v2
