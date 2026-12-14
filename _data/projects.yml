@@ -84,16 +84,42 @@
   slug: csv-vscoode
   branch: main
   repo_url: https://github.com/bash-365/csv-vscoode
-  description: CSV Grid Viewer — VS Code extension to view .csv files in a grid and sum selected cells.
+  description: 'CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with Excel-style filters, SQL queries and re-runnable pipelines.'
   stack:
   - typescript
   - vscode
   category: dev-tools
-  status: archived
+  status: active
   featured: false
-  maintained: false
+  maintained: true
+  live_url: https://apps.bash-365.com/csv-vscode/
+  docs_url: https://apps.bash-365.com/csv-vscode/guides/getting-started/
+  schema:
+    status: none
+  license: MIT
+- name: label-studio
+  slug: label-studio
+  branch: main
+  repo_url: https://github.com/bash-365/label-studio
+  description: 'Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels.'
+  stack:
+  - typescript
+  - vscode
+  category: dev-tools
+  status: active
+  featured: false
+  maintained: true
   live_url: null
   docs_url: null
   schema:
     status: none
   license: MIT
+  frontend:
+    type: ext
+    tier: tokens
+    framework: vscode-webview
+    surfaces:
+    - vscode
+    token_version: none
+    entry_url: null
+    shell: none
