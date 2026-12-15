@@ -11,5 +11,6 @@ Bourne Again Solutions Hero
 - **[bash-365.com](https://github.com/bash-365/bash-365.com)**: BASH Consulting's website at bash-365.com — a content site the content atlas already tracks, now checked out in the hub too. Live at [https://www.bash-365.com/](https://www.bash-365.com/).
 - **[bashos](https://github.com/bash-365/bashos)**: Terminal-first AI runtime that routes Claude slash commands through a LangGraph kernel onto the OpenCode engine.
 - **[csv-vscoode](https://github.com/bash-365/csv-vscoode)**: CSV Grid Editor: a VS Code extension that edits CSV and TSV files in a spreadsheet grid, with Excel-style filters, SQL queries and re-runnable pipelines. Live at [https://apps.bash-365.com/csv-vscode/](https://apps.bash-365.com/csv-vscode/).
+- **[infra](https://github.com/bash-365/infra)**: OpenTofu for BASH Consulting's IaaS platform: the Azure subscription's state, identities, governance and workloads.
 - **[label-studio](https://github.com/bash-365/label-studio)**: Label Studio: offline VS Code extension to read, preview, create, merge and deploy ZPL II and EPL2 thermal labels.
 <!-- AUTO:projects END -->
