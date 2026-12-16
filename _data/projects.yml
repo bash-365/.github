@@ -1,4 +1,30 @@
 # bash-365's fleet: the repositories this instance lists. Seeded by `tools/dash init` from bamr87/bamr87's registry; the instance's own from here on.
+- name: 1984-bookstore
+  slug: 1984-bookstore
+  branch: main
+  repo_url: https://github.com/bash-365/1984-bookstore
+  description: 'Scan, catalog, track, search, organize and analyze a bookstore''s stock: barcode and inventory-card intake, Open Library matching with a review queue, a web app and an API.'
+  stack:
+  - django
+  - python
+  category: full-stack-ai
+  status: experiment
+  featured: false
+  maintained: true
+  live_url: null
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: app
+    tier: shell
+    framework: django-templates
+    surfaces:
+    - browser
+    token_version: none
+    entry_url: null
+    shell: own
 - name: bash-365-apex
   slug: bash-365-apex
   branch: main
