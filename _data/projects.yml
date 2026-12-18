@@ -149,6 +149,33 @@
     token_version: none
     entry_url: null
     shell: own
+- name: infra
+  slug: infra
+  branch: main
+  repo_url: https://github.com/bash-365/infra
+  description: 'OpenTofu for BASH Consulting''s IaaS platform: the Azure subscription''s state, identities, governance and workloads.'
+  stack:
+  - opentofu
+  - hcl
+  - azure
+  - github-actions
+  category: dev-tools
+  status: active
+  featured: false
+  maintained: true
+  live_url: null
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: none
+    tier: none
+    framework: none
+    surfaces: []
+    token_version: none
+    entry_url: null
+    shell: none
 - name: label-studio
   slug: label-studio
   branch: main
