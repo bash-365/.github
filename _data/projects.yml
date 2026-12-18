@@ -123,6 +123,32 @@
   schema:
     status: none
   license: MIT
+- name: djangoerp
+  slug: djangoerp
+  branch: main
+  repo_url: https://github.com/bash-365/djangoerp
+  description: 'Modular Django REST ERP: double-entry accounting, inventory, purchasing, sales, manufacturing and MRP planning.'
+  stack:
+  - django
+  - python
+  category: full-stack-ai
+  status: experiment
+  featured: true
+  maintained: true
+  live_url: null
+  docs_url: null
+  schema:
+    status: none
+  license: MIT
+  frontend:
+    type: app
+    tier: shell
+    framework: django-templates
+    surfaces:
+    - browser
+    token_version: none
+    entry_url: null
+    shell: own
 - name: label-studio
   slug: label-studio
   branch: main
